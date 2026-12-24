@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T02:21:27.812736+00:00",
+  "generated_at": "2026-12-24T02:21:44.219646+00:00",
   "source": {
     "mitre_stix_url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json",
-    "object_count": 26699
+    "object_count": 26875
   },
   "counts": {
     "local_detections": 702,
     "mapped_techniques": 697,
     "mapped_tactics": 15,
-    "mapped_groups": 174,
-    "mapped_software": 842,
+    "mapped_groups": 176,
+    "mapped_software": 843,
     "mapped_detection_strategies": 706,
     "total_tactics": 15,
-    "total_groups": 178
+    "total_groups": 180
   },
   "mappings": {
     "tactics": [
@@ -2895,6 +2895,18 @@
               "0501",
               "storm"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -2939,6 +2951,12 @@
             "name": "MgBot",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S1146/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -5818,6 +5836,12 @@
             "name": "DCSYNCER.SLICK",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9065/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -5918,6 +5942,12 @@
             "name": "LaZagne",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S0349/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -9327,6 +9357,12 @@
             "name": "DEEPROOT",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9063/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -16697,6 +16733,12 @@
             "name": "The Gentlemen Ransomware",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9051/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -17959,6 +18001,12 @@
             "name": "Qilin",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S1242/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -18281,6 +18329,12 @@
             "name": "Brute Ratel C4",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S1063/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -32829,6 +32883,18 @@
               "ta455",
               "unc1549"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -37954,6 +38020,18 @@
               "ta455",
               "unc1549"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -41625,6 +41703,12 @@
             "name": "TeamPCP Cloud Stealer",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9041/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -49516,6 +49600,18 @@
               "ta455",
               "unc1549"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -51156,6 +51252,12 @@
             "name": "MiniBus",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9060/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -54286,6 +54388,12 @@
             "name": "The Gentlemen Ransomware",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9051/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -57654,6 +57762,12 @@
             "name": "TWOSTROKE",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9067/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -58228,6 +58342,12 @@
             "name": "DEEPROOT",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9063/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -60353,6 +60473,12 @@
             "name": "Mini Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9043/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -61257,6 +61383,12 @@
             "name": "MiniBrowse",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9062/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -61455,6 +61587,12 @@
             "name": "BACKUPOSINT v9.0 APEX PREDATOR",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9045/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -63500,6 +63638,12 @@
             "name": "Pacu",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S1091/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -71262,6 +71406,12 @@
             "name": "POLLBLEND",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9066/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -74239,6 +74389,12 @@
             "name": "DCSYNCER.SLICK",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9065/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -75611,6 +75767,18 @@
               "storm",
               "the"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -75655,6 +75823,12 @@
             "name": "LP-Notes",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9036/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -76728,6 +76902,12 @@
             "name": "LockBit 3.0",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S1202/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -77163,6 +77343,12 @@
             "name": "Mini Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9043/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -81814,6 +82000,18 @@
               "shinyhunters",
               "unc6240"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -83706,6 +83904,12 @@
             "name": "TWOSTROKE",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9067/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -85419,6 +85623,12 @@
             "name": "RustyWater",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9037/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -85716,6 +85926,12 @@
             "name": "Mini Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9043/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -86466,6 +86682,12 @@
             "name": "The Gentlemen Ransomware",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9051/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -87220,6 +87442,12 @@
             "name": "LIGHTRAIL",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9061/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -87711,6 +87939,12 @@
             "name": "Mini Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9043/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -89269,6 +89503,18 @@
               "ta455",
               "unc1549"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -89289,6 +89535,12 @@
             "name": "Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9008/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -89346,6 +89598,12 @@
             "name": "Pacu",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S1091/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -89597,7 +89855,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0277",
@@ -89697,6 +89962,12 @@
             "name": "XCSSET",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S0658/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -90597,6 +90868,12 @@
             "name": "Kali365",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9044/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -91540,6 +91817,12 @@
             "name": "LAMEHUG",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9035/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -93709,6 +93992,18 @@
               "smokey",
               "ta455",
               "unc1549"
+            ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
             ]
           }
         ],
@@ -96178,6 +96473,12 @@
             "name": "TWOSTROKE",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9067/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -98604,6 +98905,12 @@
             "name": "HermeticWizard",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S0698/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -98745,6 +99052,12 @@
             "name": "Net Crawler",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S0056/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -99057,6 +99370,18 @@
               "ta455",
               "unc1549"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -99083,6 +99408,12 @@
             "name": "Bad Rabbit",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S0606/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -102357,6 +102688,18 @@
               "tempest",
               "unc3944"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -102371,6 +102714,12 @@
             "name": "TRANSLATEXT",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S1201/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -103027,6 +103376,12 @@
             "name": "Valak",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S0476/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -110377,6 +110732,12 @@
             "name": "LockBit 2.0",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S1199/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -116567,6 +116928,18 @@
               "storm",
               "the"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -116617,6 +116990,12 @@
             "name": "Qilin",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S1242/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -117800,7 +118179,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0488",
@@ -123878,6 +124264,18 @@
               "shinyhunters",
               "unc6240"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -124090,9 +124488,28 @@
             "keywords": [
               "unc3886"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0174",
@@ -124632,6 +125049,12 @@
             "name": "Mini Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9043/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -125024,6 +125447,12 @@
             "name": "TeamPCP Cloud Stealer",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9041/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -133486,7 +133915,34 @@
             "url": "https://attack.mitre.org/tactics/TA0040/"
           }
         ],
-        "groups": [],
+        "groups": [
+          {
+            "group_id": "G1027",
+            "name": "CyberAv3ngers",
+            "url": "https://attack.mitre.org/groups/G1027/",
+            "aliases": [
+              "CyberAv3ngers",
+              "HYDRO KITTEN",
+              "Soldiers of Solomon",
+              "Storm-0784",
+              "TGR-STA-1128",
+              "UNC5691"
+            ],
+            "keywords": [
+              "0784",
+              "1128",
+              "cyberav3ngers",
+              "hydro",
+              "kitten",
+              "soldiers",
+              "solomon",
+              "sta",
+              "storm",
+              "tgr",
+              "unc5691"
+            ]
+          }
+        ],
         "software": [],
         "detection_strategies": [
           {
@@ -136654,6 +137110,18 @@
               "group",
               "medusa"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -136788,6 +137256,12 @@
             "name": "PHPsert",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9028/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -137937,6 +138411,18 @@
               "0501",
               "storm"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -138611,6 +139097,12 @@
             "name": "MiniBus",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9060/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -138785,6 +139277,12 @@
             "name": "TeamPCP Cloud Stealer",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9041/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -139002,6 +139500,12 @@
             "name": "BACKUPOSINT v9.0 APEX PREDATOR",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9045/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -139448,6 +139952,12 @@
             "name": "TruffleHog",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S9009/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -142566,7 +143076,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0473",
@@ -148993,6 +149510,18 @@
               "shinyhunters",
               "unc6240"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -149031,6 +149560,12 @@
             "name": "Kali365",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9044/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -149364,6 +149899,12 @@
             "name": "BADHATCH",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S1081/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -149498,6 +150039,12 @@
             "name": "Pupy",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S0192/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -150025,6 +150572,18 @@
               "shinyhunters",
               "unc6240"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -150177,6 +150736,12 @@
             "name": "Vidar",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9050/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -150593,6 +151158,18 @@
               "unc6780",
               "water"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -150679,6 +151256,12 @@
             "name": "Mini Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9043/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -150721,6 +151304,18 @@
             "keywords": [
               "teamtnt"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -150759,6 +151354,12 @@
             "name": "BACKUPOSINT v9.0 APEX PREDATOR",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9045/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -152871,6 +153472,18 @@
             "keywords": [
               "malteiro"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -153029,6 +153642,12 @@
             "name": "TeamPCP Cloud Stealer",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9041/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -154706,6 +155325,12 @@
             "name": "BACKUPOSINT v9.0 APEX PREDATOR",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9045/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -155613,6 +156238,12 @@
             "name": "Kali365",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9044/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -156046,6 +156677,18 @@
               "typhoon",
               "vixen"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -156299,6 +156942,12 @@
             "name": "Rubeus",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S1071/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -165899,6 +166548,18 @@
               "ta455",
               "unc1549"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -167590,6 +168251,12 @@
             "name": "Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9008/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -170329,6 +170996,12 @@
             "name": "SPAWNCHIMERA",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9024/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -170739,6 +171412,18 @@
               "sandstorm",
               "void"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -170873,6 +171558,12 @@
             "name": "LIGHTRAIL",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9061/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -175501,6 +176192,12 @@
             "name": "TeamPCP Cloud Stealer",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9041/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -181739,7 +182436,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0879",
@@ -181859,7 +182563,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0853",
@@ -182505,6 +183216,18 @@
               "smokey",
               "ta455",
               "unc1549"
+            ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
             ]
           }
         ],
@@ -184948,6 +185671,12 @@
             "name": "Lizar",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S0681/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -185621,6 +186350,18 @@
               "0501",
               "storm"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [],
@@ -185762,6 +186503,18 @@
               "ta455",
               "unc1549"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -185770,6 +186523,12 @@
             "name": "LazyWiper",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9039/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -186218,6 +186977,18 @@
               "libra",
               "shinyhunters",
               "unc6240"
+            ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
             ]
           }
         ],
@@ -187052,7 +187823,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0819",
@@ -187849,6 +188627,18 @@
               "volt",
               "voltzite"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [],
@@ -188298,7 +189088,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0856",
@@ -188585,6 +189382,12 @@
             "name": "Shai-Hulud",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9008/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -188757,7 +189560,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0810",
@@ -188871,7 +189681,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0817",
@@ -189294,7 +190111,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0867",
@@ -189359,7 +190183,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0868",
@@ -189470,7 +190301,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0860",
@@ -189532,7 +190370,14 @@
           }
         ],
         "groups": [],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0832",
@@ -189675,7 +190520,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0858",
@@ -189977,6 +190829,18 @@
               "libra",
               "shinyhunters",
               "unc6240"
+            ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
             ]
           }
         ],
@@ -191206,6 +192070,12 @@
             "name": "AADInternals",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S0677/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -191286,6 +192156,18 @@
               "twill",
               "typhoon",
               "unc6384"
+            ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
             ]
           }
         ],
@@ -191957,6 +192839,18 @@
               "ta455",
               "unc1549"
             ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
+            ]
           }
         ],
         "software": [
@@ -192536,6 +193430,18 @@
             ],
             "keywords": [
               "teamtnt"
+            ]
+          },
+          {
+            "group_id": "G1060",
+            "name": "VAPOR PANDA",
+            "url": "https://attack.mitre.org/groups/G1060/",
+            "aliases": [
+              "VAPOR PANDA"
+            ],
+            "keywords": [
+              "panda",
+              "vapor"
             ]
           }
         ],
@@ -194623,6 +195529,12 @@
             "name": "Pacu",
             "type": "tool",
             "url": "https://attack.mitre.org/software/S1091/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -195762,7 +196674,14 @@
           }
         ],
         "groups": [],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0539",
@@ -197554,6 +198473,12 @@
             "name": "Kali365",
             "type": "malware",
             "url": "https://attack.mitre.org/software/S9044/"
+          },
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
           }
         ],
         "detection_strategies": [
@@ -197698,7 +198623,14 @@
             ]
           }
         ],
-        "software": [],
+        "software": [
+          {
+            "software_id": "S9069",
+            "name": "ARTEX",
+            "type": "tool",
+            "url": "https://attack.mitre.org/software/S9069/"
+          }
+        ],
         "detection_strategies": [
           {
             "strategy_id": "DET0918",
@@ -212448,6 +213380,38 @@
         ]
       },
       {
+        "group_id": "G1027",
+        "name": "CyberAv3ngers",
+        "url": "https://attack.mitre.org/groups/G1027/",
+        "aliases": [
+          "CyberAv3ngers",
+          "HYDRO KITTEN",
+          "Soldiers of Solomon",
+          "Storm-0784",
+          "TGR-STA-1128",
+          "UNC5691"
+        ],
+        "keywords": [
+          "0784",
+          "1128",
+          "cyberav3ngers",
+          "hydro",
+          "kitten",
+          "soldiers",
+          "solomon",
+          "sta",
+          "storm",
+          "tgr",
+          "unc5691"
+        ],
+        "mapped_techniques": [
+          "T1491"
+        ],
+        "mapped_detections": [
+          "DET-AI-0314"
+        ]
+      },
+      {
         "group_id": "G1028",
         "name": "APT-C-23",
         "url": "https://attack.mitre.org/groups/G1028/",
@@ -214985,6 +215949,87 @@
           "DET-AI-0681",
           "DET-AI-0686",
           "DET-E-002"
+        ]
+      },
+      {
+        "group_id": "G1060",
+        "name": "VAPOR PANDA",
+        "url": "https://attack.mitre.org/groups/G1060/",
+        "aliases": [
+          "VAPOR PANDA"
+        ],
+        "keywords": [
+          "panda",
+          "vapor"
+        ],
+        "mapped_techniques": [
+          "T1003",
+          "T1036.005",
+          "T1046",
+          "T1057",
+          "T1078",
+          "T1083",
+          "T1098",
+          "T1105",
+          "T1110.003",
+          "T1114",
+          "T1190",
+          "T1210",
+          "T1212",
+          "T1505.003",
+          "T1518.001",
+          "T1550.001",
+          "T1552.001",
+          "T1552.004",
+          "T1552.005",
+          "T1555",
+          "T1558.001",
+          "T1566.002",
+          "T1572",
+          "T1587.001",
+          "T1588.006",
+          "T1588.007",
+          "T1589.001",
+          "T1592",
+          "T1598",
+          "T1608",
+          "T1608.001",
+          "T1609"
+        ],
+        "mapped_detections": [
+          "DET-AI-0005",
+          "DET-AI-0066",
+          "DET-AI-0083",
+          "DET-AI-0116",
+          "DET-AI-0155",
+          "DET-AI-0162",
+          "DET-AI-0176",
+          "DET-AI-0189",
+          "DET-AI-0194",
+          "DET-AI-0199",
+          "DET-AI-0243",
+          "DET-AI-0264",
+          "DET-AI-0266",
+          "DET-AI-0338",
+          "DET-AI-0343",
+          "DET-AI-0410",
+          "DET-AI-0415",
+          "DET-AI-0418",
+          "DET-AI-0419",
+          "DET-AI-0431",
+          "DET-AI-0454",
+          "DET-AI-0494",
+          "DET-AI-0512",
+          "DET-AI-0563",
+          "DET-AI-0573",
+          "DET-AI-0574",
+          "DET-AI-0576",
+          "DET-AI-0591",
+          "DET-AI-0614",
+          "DET-AI-0633",
+          "DET-AI-0634",
+          "DET-AI-0640",
+          "DET-I-001"
         ]
       }
     ],
@@ -246820,6 +247865,187 @@
           "DET-AI-0425",
           "DET-AI-0515",
           "DET-AI-0517"
+        ]
+      },
+      {
+        "software_id": "S9069",
+        "name": "ARTEX",
+        "type": "tool",
+        "url": "https://attack.mitre.org/software/S9069/",
+        "mapped_techniques": [
+          "T1003",
+          "T1003.006",
+          "T1003.008",
+          "T1008",
+          "T1021.001",
+          "T1021.004",
+          "T1021.006",
+          "T1049",
+          "T1057",
+          "T1059.001",
+          "T1059.003",
+          "T1059.004",
+          "T1059.006",
+          "T1059.007",
+          "T1059.009",
+          "T1069.003",
+          "T1071.001",
+          "T1074.001",
+          "T1078",
+          "T1078.003",
+          "T1078.004",
+          "T1083",
+          "T1087.002",
+          "T1087.004",
+          "T1090",
+          "T1090.002",
+          "T1090.003",
+          "T1098",
+          "T1098.001",
+          "T1098.003",
+          "T1098.004",
+          "T1102",
+          "T1102.002",
+          "T1105",
+          "T1110.001",
+          "T1110.002",
+          "T1110.003",
+          "T1114",
+          "T1114.002",
+          "T1136",
+          "T1190",
+          "T1199",
+          "T1212",
+          "T1213.003",
+          "T1213.006",
+          "T1505.003",
+          "T1518.001",
+          "T1526",
+          "T1528",
+          "T1530",
+          "T1543.005",
+          "T1550.001",
+          "T1550.002",
+          "T1550.003",
+          "T1552.001",
+          "T1552.004",
+          "T1552.005",
+          "T1555",
+          "T1555.006",
+          "T1557",
+          "T1558.003",
+          "T1567.004",
+          "T1571",
+          "T1572",
+          "T1580",
+          "T1586.003",
+          "T1587",
+          "T1588.002",
+          "T1588.007",
+          "T1590.004",
+          "T1593",
+          "T1593.003",
+          "T1594",
+          "T1595.001",
+          "T1595.002",
+          "T1595.003",
+          "T1596",
+          "T1596.002",
+          "T1596.005",
+          "T1606.002",
+          "T1651",
+          "T1671",
+          "T1683.001",
+          "T1683.002"
+        ],
+        "mapped_detections": [
+          "DET-AI-0005",
+          "DET-AI-0011",
+          "DET-AI-0013",
+          "DET-AI-0017",
+          "DET-AI-0030",
+          "DET-AI-0033",
+          "DET-AI-0035",
+          "DET-AI-0089",
+          "DET-AI-0116",
+          "DET-AI-0118",
+          "DET-AI-0120",
+          "DET-AI-0121",
+          "DET-AI-0123",
+          "DET-AI-0124",
+          "DET-AI-0126",
+          "DET-AI-0135",
+          "DET-AI-0146",
+          "DET-AI-0153",
+          "DET-AI-0155",
+          "DET-AI-0158",
+          "DET-AI-0159",
+          "DET-AI-0162",
+          "DET-AI-0165",
+          "DET-AI-0167",
+          "DET-AI-0168",
+          "DET-AI-0170",
+          "DET-AI-0171",
+          "DET-AI-0176",
+          "DET-AI-0177",
+          "DET-AI-0179",
+          "DET-AI-0180",
+          "DET-AI-0184",
+          "DET-AI-0186",
+          "DET-AI-0189",
+          "DET-AI-0192",
+          "DET-AI-0193",
+          "DET-AI-0194",
+          "DET-AI-0199",
+          "DET-AI-0201",
+          "DET-AI-0225",
+          "DET-AI-0243",
+          "DET-AI-0249",
+          "DET-AI-0266",
+          "DET-AI-0270",
+          "DET-AI-0273",
+          "DET-AI-0338",
+          "DET-AI-0343",
+          "DET-AI-0346",
+          "DET-AI-0347",
+          "DET-AI-0349",
+          "DET-AI-0367",
+          "DET-AI-0410",
+          "DET-AI-0411",
+          "DET-AI-0412",
+          "DET-AI-0415",
+          "DET-AI-0418",
+          "DET-AI-0419",
+          "DET-AI-0431",
+          "DET-AI-0437",
+          "DET-AI-0448",
+          "DET-AI-0456",
+          "DET-AI-0501",
+          "DET-AI-0511",
+          "DET-AI-0512",
+          "DET-AI-0535",
+          "DET-AI-0561",
+          "DET-AI-0562",
+          "DET-AI-0569",
+          "DET-AI-0574",
+          "DET-AI-0583",
+          "DET-AI-0596",
+          "DET-AI-0599",
+          "DET-AI-0600",
+          "DET-AI-0602",
+          "DET-AI-0603",
+          "DET-AI-0604",
+          "DET-AI-0605",
+          "DET-AI-0607",
+          "DET-AI-0610",
+          "DET-AI-0632",
+          "DET-AI-0656",
+          "DET-AI-0667",
+          "DET-AI-0678",
+          "DET-AI-0679",
+          "DET-E-001",
+          "DET-E-002",
+          "DET-I-001"
         ]
       }
     ],
